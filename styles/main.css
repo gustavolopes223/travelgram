@@ -1,0 +1,13 @@
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-block: 24px;
+    gap: 24px;
+    background-color: var(--bg-color);
+}
+
+main img {
+    max-width: 286px;
+    height: 286px;
+}
