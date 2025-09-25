@@ -1,0 +1,10 @@
+footer {
+    display: flex;
+    margin: 24px 32px;
+    padding-block: 24px;
+    gap: 24px;
+}
+
+footer span:nth-child(1) {
+margin-right: auto;
+}
