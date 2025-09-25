@@ -21,5 +21,10 @@ nav ul li:last-child img {
     height: 40px;
 } 
 
+nav ul li:last-child img:hover {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.548);
+    border-radius: 50%;
+}
+
 
 

@@ -3,6 +3,7 @@ footer {
     margin: 24px 32px;
     padding-block: 24px;
     gap: 24px;
+    font: var(--text-md);
 }
 
 footer span:nth-child(1) {
