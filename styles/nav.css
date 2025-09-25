@@ -1,4 +1,4 @@
-div {
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -7,7 +7,7 @@ div {
     padding-block: 20px;
 }
 
-div ul {
+nav ul {
     list-style: none;
     display: flex;
     align-items: center;
@@ -16,7 +16,7 @@ div ul {
     padding-block: 8px;
 }
 
-div ul li:last-child img {
+nav ul li:last-child img {
     width: 40px;
     height: 40px;
 } 
